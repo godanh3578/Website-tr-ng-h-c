@@ -1,0 +1,193 @@
+﻿*{
+    margin: 0; padding: 0;
+    box-sizing: border-box;
+    font-family: Arial;
+  }
+  body{ background: #f7f7f7; }  
+.header{
+  background: #003366;
+  color: white;
+  padding: 18px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: sticky;
+  top:0;
+  z-index: 100;
+}
+.logo{ font-size: 22px; font-weight: bold; }
+
+.nav a{
+  color: white;
+  text-decoration: none;
+  margin-left: 22px;
+}
+.nav a:hover{ text-decoration: underline; }
+.hero{
+  background: linear-gradient(rgba(0,0,0,.4), rgba(0,0,0,.4)),
+              url("https://picsum.photos/1600/600") center/cover;
+  height: 350px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  text-align: center;
+}
+.hero h1{ font-size: 38px; margin-bottom: 10px; }
+.hero p{ font-size: 18px; }
+.btn-primary{
+  display: inline-block;
+  padding: 10px 22px;
+  background: #ffcc00;
+  color: black;
+  border-radius: 8px;
+  font-weight: bold;
+  text-decoration: none;
+  margin-top: 12px;
+}
+.btn-primary:hover{ background: #ffe27a; }
+.section{
+  padding: 60px 40px;
+  background: #fff;
+  margin-bottom: 25px;
+}
+.section h2{
+  text-align: center;
+  margin-bottom: 20px;
+  color: #003366;
+}
+.about{
+  display: flex;
+  gap: 35px;
+  align-items: center;
+}
+.about-text{ flex: 1; }
+.about-img img{
+  width: 100%; border-radius: 10px;
+}
+.card-container{
+  display: flex;
+  gap: 25px;
+  justify-content: center;
+}
+.card{
+  flex: 1;
+  background: #fff;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 0 6px #ccc;
+  text-align: center;
+}
+.activity-list{
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.activity-item{
+  background: #eee;
+  padding: 14px;
+  border-radius: 8px;
+}
+.teacher-container{
+  display: flex;
+  gap: 30px;
+  justify-content: center;
+  margin-top: 20px;
+}
+.teacher-card{
+  width: 220px;
+  text-align: center;
+}
+.teacher-card img{
+  width: 140px; height: 140px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 10px;
+}
+.news-container{
+  display: flex;
+  gap: 25px;
+  margin-top: 25px;
+}
+.news-card{
+  background: #fff;
+  padding: 12px;
+  border-radius: 10px;
+  width: 280px;
+  box-shadow: 0 0 6px #ccc;
+}
+.news-card img{
+  width:100%; border-radius:10px; margin-bottom:10px;
+}
+.contact-flex{
+  display: flex;
+  gap: 40px;
+  margin-top: 25px;
+}
+.contact-info{ flex: 1; }
+.contact-form{
+  flex: 1;
+  background:#fff;
+  padding:25px;
+  border-radius:12px;
+  box-shadow:0 0 6px #ccc;
+}
+.form-group{ display:flex; flex-direction:column; margin-bottom:15px; }
+.form-group input,
+.form-group textarea{
+  padding:10px;
+  border:1px solid #aaa;
+  border-radius:6px;
+}
+.social-links {
+  display: flex;
+  gap: 12px;
+  margin-top: 8px;
+}
+
+.social-links img {
+  width: 22px;
+  height: 22px;
+  opacity: 0.85;
+  transition: transform 0.2s, opacity 0.2s;
+}
+
+.social-links img:hover {
+  transform: scale(1.2);
+  opacity: 1;
+}
+
+.gallery-grid{
+  display:flex;
+  flex-wrap:wrap;
+  justify-content:center;
+  gap:20px;
+}
+.gallery-grid img{
+  width:300px; height:200px;
+  object-fit:cover;
+  border-radius:10px;
+  box-shadow:0 0 6px #ccc;
+}
+.achievement-container{
+  display:flex;
+  gap:25px;
+  margin-top:20px;
+}
+.achievement-card{
+  flex:1;
+  background:#fff;
+  padding:20px;
+  border-radius:10px;
+  box-shadow:0 0 6px #ccc;
+}
+.achievement-card h3{
+  color:#003366;
+  margin-bottom:10px;
+}
+.footer{
+  background:#003366;
+  color:white;
+  text-align:center;
+  padding:20px;
+}
